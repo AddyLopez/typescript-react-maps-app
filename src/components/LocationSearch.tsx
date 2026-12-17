@@ -6,11 +6,28 @@ interface LocationSearchProps {
 }
 
 function LocationSearch({ onPlaceClick }: LocationSearchProps) {
+  const [term, setTerm] = useState(""); // generic type unnecessary in this case due to type inference
   const [places, setPlaces] = useState<Place[]>([]); // generic type of array of Place objects defined in angle brackets
+
+  const handleSubmit = async (event: React.SubmitEvent<HTMLFormElement>) => {
+    event.preventDefault();
+
+    console.log("Nead to search api...", term);
+  };
 
   return (
     <section>
-      <h2>Search for a location!</h2>
+      <form onSubmit={handleSubmit}>
+        <label className="font-bold" htmlFor="term">
+          Search
+        </label>
+        <input
+          className="border border-gray-300 rounded-md shadow-sm focus:border-indigo-500 px-4 py-2 w-full"
+          id="term"
+          value={term}
+          onChange={(event) => setTerm(event.target.value)}
+        />
+      </form>
     </section>
   );
 }
