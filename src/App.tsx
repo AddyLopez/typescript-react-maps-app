@@ -1,10 +1,23 @@
+import LocationSearch from "./components/LocationSearch";
+import Map from "./components/Map";
+
 function App() {
   return (
-    <main className="container">
-      <h1 className="font-bold text-2xl text-center mt-9 mb-9">
-        Typescript React Maps Application
-      </h1>
-    </main>
+    <div className="container">
+      <header>
+        <h1 className="font-bold text-2xl text-center mt-9 mb-9">
+          Typescript React Maps Application
+        </h1>
+      </header>
+      <main className="h-screen w-screen grid grid-cols-12">
+        <div className="col-span-3 p-2">
+          <LocationSearch />
+        </div>
+        <div className="col-span-9">
+          <Map />
+        </div>
+      </main>
+    </div>
   );
 }
 
