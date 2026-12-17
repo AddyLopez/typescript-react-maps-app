@@ -1,3 +1,5 @@
+import type { Place } from "../api/Place"; // import typescript interface Place from Place.ts
+
 function LocationSearch() {
   return (
     <section>
