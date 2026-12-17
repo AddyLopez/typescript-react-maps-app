@@ -15,7 +15,11 @@ function App() {
       </header>
       <main className="h-screen w-screen grid grid-cols-12">
         <div className="col-span-3 p-2">
-          <LocationSearch />
+          <LocationSearch
+            onPlaceClick={(place) =>
+              setPlace(place)
+            } /* relies on type inference */
+          />
         </div>
         <div className="col-span-9">
           <Map place={place} />
