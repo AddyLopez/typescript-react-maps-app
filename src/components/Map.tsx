@@ -26,7 +26,7 @@ function Map({ place }: MapProps) {
       className="h-full"
     >
       <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-      {place && <Marker position={[place.latitude, place.longitude]} />}
+      {place && <Marker position={[place.latitude, place.longitude]}></Marker>}
     </MapContainer>
   );
 }
