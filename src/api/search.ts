@@ -12,12 +12,10 @@ interface SearchResponse {
   }[];
 }
 
-const apiURL = import.meta.env.VITE_API_URL;
-
 export const search = async (term: string) => {
   // reconfigure request URL (from "https://nominatim.openstreetmap.org" to avert CORS issue in development
   const response = await fetch(
-    `${apiURL || "/api"}/search?q=${term}&format=geojson&addressdetails=1&layer=address&limit=5`,
+    `https://nominatim.openstreetmap.org/search?q=${term}&format=geojson&addressdetails=1&layer=address&limit=5`,
   ); // geojson format rather than default XML
 
   const data: SearchResponse = await response.json(); // Add type annotation so it isn't inferred as type "any"
