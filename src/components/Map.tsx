@@ -1,4 +1,4 @@
-// import "leaflet/dist/leaflet.css";
+import "leaflet/dist/leaflet.css";
 import type { Map as LeafletMap } from "leaflet";
 import { useEffect, useRef } from "react";
 import { MapContainer, TileLayer, Marker } from "react-leaflet";
@@ -26,7 +26,7 @@ function Map({ place }: MapProps) {
       className="h-full"
     >
       <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-      {place && <Marker position={[place.latitude, place.longitude]}></Marker>}
+      {place && <Marker position={[place.latitude, place.longitude]} />}
     </MapContainer>
   );
 }
