@@ -25,8 +25,8 @@ export const search = async (term: string) => {
     return {
       id: feature.properties.place_id,
       name: feature.properties.display_name,
-      latitude: feature.geometry.coordinates[0],
-      longitude: feature.geometry.coordinates[1],
+      latitude: feature.geometry.coordinates[1],
+      longitude: feature.geometry.coordinates[0],
     }; // Return object of type Place
   });
 
