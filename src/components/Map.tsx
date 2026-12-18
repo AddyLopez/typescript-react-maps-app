@@ -1,4 +1,4 @@
-import "leaflet/dist/leaflet.css";
+// import "leaflet/dist/leaflet.css";
 import type { Map as LeafletMap } from "leaflet";
 import { useEffect, useRef } from "react";
 import { MapContainer, TileLayer, Marker } from "react-leaflet";
