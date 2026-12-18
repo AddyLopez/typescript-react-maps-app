@@ -7,7 +7,7 @@ function App() {
   const [place, setPlace] = useState<Place | null>(null); // code between angle brackets defines a generic type of Place object or null
 
   return (
-    <div className="container">
+    <div className="m-2">
       <header>
         <h1 className="font-bold text-2xl text-center mt-9 mb-9">
           Typescript React Maps Application
