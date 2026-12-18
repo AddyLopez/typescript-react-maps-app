@@ -1,3 +1,5 @@
+import type { Place } from "./Place";
+
 interface SearchResponse {
   features: {
     geometry: {
@@ -18,5 +20,15 @@ export const search = async (term: string) => {
 
   const data: SearchResponse = await response.json(); // Add type annotation so it isn't inferred as type "any"
 
-  console.log(data);
+  // reformat API data to conform to Place type expected throughout this application
+  const places: Place[] = data.features.map((feature) => {
+    return {
+      id: feature.properties.place_id,
+      name: feature.properties.display_name,
+      latitude: feature.geometry.coordinates[0],
+      longitude: feature.geometry.coordinates[1],
+    }; // Return object of type Place
+  });
+
+  return places;
 };
