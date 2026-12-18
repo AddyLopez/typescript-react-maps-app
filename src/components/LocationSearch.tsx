@@ -21,11 +21,11 @@ function LocationSearch({ onPlaceClick }: LocationSearchProps) {
     <section>
       <section>
         <form onSubmit={handleSubmit}>
-          <label className="font-bold" htmlFor="term">
-            Search
+          <label className="font-bold text-xl" htmlFor="term">
+            Search:
           </label>
           <input
-            className="border border-gray-300 rounded-md shadow-sm focus:border-indigo-500 px-4 py-2 w-full"
+            className="border border-gray-300 rounded-md shadow-sm focus:border-indigo-500 px-4 py-2 mt-2 w-full"
             id="term"
             value={term}
             onChange={(event) => setTerm(event.target.value)}
@@ -33,19 +33,19 @@ function LocationSearch({ onPlaceClick }: LocationSearchProps) {
         </form>
       </section>
       <section>
-        <h3 className="font-bold mt-6">Found Locations</h3>
+        <h3 className="font-bold mt-6 mb-2 text-xl">Found Locations:</h3>
         <div className="grid grid-cols-[1fr_40px] gap-2 mt-2 items-center">
           {places.map((place) => {
             return (
               <Fragment key={place.id}>
                 <p className="text-sm">{place.name}</p>
                 <button
-                  className="bg-blue-500 text-xs text-white font-bold py-1 px-1 rounded cursor-pointer"
+                  className="bg-blue-500 text-sm text-white font-bold py-1 px-1 rounded cursor-pointer"
                   onClick={() => onPlaceClick(place)}
                 >
                   Go
                 </button>
-                <div className="border-b w-full col-span-2" />
+                <div className="border-b w-full col-span-2 mt-2 mb-2" />
               </Fragment>
             );
           })}
