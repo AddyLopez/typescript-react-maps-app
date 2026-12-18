@@ -22,7 +22,7 @@ function LocationSearch({ onPlaceClick }: LocationSearchProps) {
       <section>
         <form onSubmit={handleSubmit}>
           <label className="font-bold text-xl" htmlFor="term">
-            Search:
+            Search for a City:
           </label>
           <input
             className="border border-gray-300 rounded-md shadow-sm focus:border-indigo-500 px-4 py-2 mt-2 w-full"
@@ -33,7 +33,7 @@ function LocationSearch({ onPlaceClick }: LocationSearchProps) {
         </form>
       </section>
       <section>
-        <h3 className="font-bold mt-6 mb-2 text-xl">Found Locations:</h3>
+        <h3 className="font-bold mt-6 mb-2 text-xl">Locations Found:</h3>
         <div className="grid grid-cols-[1fr_40px] gap-2 mt-2 items-center">
           {places.map((place) => {
             return (
