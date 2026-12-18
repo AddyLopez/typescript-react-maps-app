@@ -14,16 +14,25 @@ function App() {
         </h1>
       </header>
       <main className="h-screen w-screen grid grid-cols-12">
-        <div className="col-span-3 p-2">
+        <section className="col-span-4 p-3">
           <LocationSearch
             onPlaceClick={(place) =>
               setPlace(place)
             } /* relies on type inference */
           />
-        </div>
-        <div className="col-span-9">
+          <footer className="text-sm fixed left-3 bottom-3 text-blue-600 underline bg-white">
+            <a
+              href="https://github.com/AddyLopez/typescript-react-maps-app"
+              title="To GitHub repository"
+              target="_blank"
+            >
+              Coded by Addy López
+            </a>
+          </footer>
+        </section>
+        <section className="col-span-8">
           <Map place={place} />
-        </div>
+        </section>
       </main>
     </div>
   );
