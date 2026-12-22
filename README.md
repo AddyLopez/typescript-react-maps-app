@@ -10,8 +10,8 @@ A single-page application (SPA) with a map and search capabilities built in Reac
 
 The emphasis of this project was on practicing how to integrate TypeScript with React. In addition to techniques of standard fluency in React (JSX, callbacks, click events, hooks, state, mapping over data, passing props, conditional rendering, etc.), my code employs such techniques as:
 
-- defining type interfaces for efficient re-use across the application,
-- generic type annotation to resolve failed type inference when configuring state with the useState React hook or a reference with the useRef React hook,
+- defining type interfaces for efficient re-use across the application
+- generic type annotation to resolve failed type inference when configuring state with the useState React hook or a reference with the useRef React hook
 - defining type interfaces for props passed into React components
 - form submission with TypeScript
 - using well-specified type assertion to prevent type "any" when fetching and returning data
